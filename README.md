@@ -1,3 +1,36 @@
+## Usage via npx
+
+You can run the MCP server using npx without needing to install docker or download binaries manually. This is the easiest way to integrate with AI IDEs like Cursor or Windsurf.
+
+```bash
+npx mcp-grafana-npx@latest
+```
+
+### IDE Integration (Cursor / Windsurf)
+
+To integrate this MCP server into Cursor or Windsurf, add the following configuration to your MCP settings (e.g. `.codeium/windsurf/mcp_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "grafana": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-grafana-npx@latest"
+      ],
+      "env": {
+        "GRAFANA_URL": "https://your-grafana-instance.grafana.net/",
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": "glsa_your_token_here"
+      }
+    }
+  }
+}
+```
+
+The wrapper will automatically detect your OS and architecture, download the correct binary, and execute it over `stdio` which is required for the IDEs.
+
+
 # Grafana MCP server
 
 [![Unit Tests](https://github.com/grafana/mcp-grafana/actions/workflows/unit.yml/badge.svg)](https://github.com/grafana/mcp-grafana/actions/workflows/unit.yml)
@@ -1014,3 +1047,5 @@ This project is licensed under the [Apache License, Version 2.0](LICENSE).
 
 [mcp]: https://modelcontextprotocol.io/
 [service-account]: https://grafana.com/docs/grafana/latest/administration/service-accounts/#add-a-token-to-a-service-account-in-grafana
+
+

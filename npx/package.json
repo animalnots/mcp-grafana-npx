@@ -1,0 +1,23 @@
+{
+  "name": "mcp-grafana-npx",
+  "version": "1.0.0",
+  "description": "Grafana MCP server wrapper for running via npx",
+  "main": "index.js",
+  "bin": {
+    "mcp-grafana-npx": "index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "grafana",
+    "server"
+  ],
+  "author": "Grafana",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "tar": "^6.2.0",
+    "unzipper": "^0.11.4"
+  }
+}

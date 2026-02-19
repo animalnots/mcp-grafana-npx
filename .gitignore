@@ -13,3 +13,8 @@ wheels/
 # Virtual environments
 .venv
 .envrc
+
+# npx wrapper
+npx/node_modules/
+npx/bin/
+
