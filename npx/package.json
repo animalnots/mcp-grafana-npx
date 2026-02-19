@@ -1,11 +1,15 @@
 {
   "name": "mcp-grafana-npx",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Grafana MCP server wrapper for running via npx",
   "main": "index.js",
   "bin": {
     "mcp-grafana-npx": "index.js"
   },
+  "files": [
+    "index.js",
+    "README.md"
+  ],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
